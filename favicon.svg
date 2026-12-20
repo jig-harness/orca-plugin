@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>orca-plugin</title>
+  <rect width="64" height="64" rx="14" fill="#251E18"/>
+  <path fill="#82D2A8" d="M7 23V8H24V14H14V23ZM40 8H57V23H50V14H40ZM7 41H14V50H24V56H7ZM50 41H57V56H40V50H50Z"/>
+  <path fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+        d="M19 30Q32 17 45 30 M25 36Q32 29 39 36 M32 42V42.3"/>
+</svg>
